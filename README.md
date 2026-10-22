@@ -1,4 +1,4 @@
-# Hi there, I'm Your Name 👋
+# Hi, I'm Hamza
 
 <p align="left">
   <a href="https://your-portfolio-link.com">
